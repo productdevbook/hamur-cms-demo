@@ -1,0 +1,32 @@
+{
+  "name": "hamur-cms-demo",
+  "private": true,
+  "type": "module",
+  "imports": {
+    "#app/*": "./app/*",
+    "#shared/*": "./shared/*"
+  },
+  "scripts": {
+    "dev": "hamur dev",
+    "build": "hamur build",
+    "migrate": "hamur db migrate --prod",
+    "preview": "hamur preview",
+    "typecheck": "hamur typecheck",
+    "test": "bun test",
+    "postinstall": "hamur typegen"
+  },
+  "dependencies": {
+    "@hamur/adapter-html": "0.4.0",
+    "@hamur/auth": "0.4.0",
+    "@hamur/blob": "0.4.0",
+    "@hamur/cms": "0.4.0",
+    "@hamur/content": "0.4.0",
+    "@hamur/db": "0.4.0",
+    "hamur": "0.4.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.5.0",
+    "typescript": "^7.0.2",
+    "wrangler": "4.176.0"
+  }
+}

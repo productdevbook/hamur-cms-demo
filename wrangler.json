@@ -1,0 +1,16 @@
+{
+  "name": "hamur-cms-demo",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "hamur-cms-demo",
+      "database_id": "a7e9d93f-65ff-45cf-8890-ee7fde2e9c66"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "BLOB",
+      "bucket_name": "hamur-cms-demo"
+    }
+  ]
+}
